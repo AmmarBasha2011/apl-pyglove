@@ -1,0 +1,20 @@
+{
+  "name": "pyglove",
+  "package": "pyglove",
+  "version": "1.0.0",
+  "title": "مكتبة pyglove — مكتبة pyglove للغة APL للغة APL",
+  "description": "مكتبة pyglove للغة APL. كلمات عربية للغة APL تلف حزمة pyglove.",
+  "entry": "pyglove_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyglove"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyglove"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyglove"
+}
