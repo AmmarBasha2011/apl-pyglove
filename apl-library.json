@@ -3,7 +3,7 @@
  "package": "pyglove",
  "version": "1.0.0",
  "title": "مكتبة pyglove للغة APL",
- "description": "مكتبة pyglove للغة APL. كلمات عربية للغة APL تلف حزمة pyglove.",
+ "description": "تعديل كائنات بايثون برمجيًا بأسماء عربية: الترقيع والأنماط والترميز.",
  "entry": "pyglove_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
